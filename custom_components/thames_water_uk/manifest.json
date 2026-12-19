@@ -1,6 +1,9 @@
 {
   "domain": "thames_water_uk",
   "name": "Thames Water UK",
+  "categories": [
+    "water.meters_leak_detection"
+  ],
   "codeowners": [
     "@wakefib"
   ],

@@ -16,7 +16,9 @@ See when your household uses water and check for unexpected overnight use in Hom
 
 You need Home Assistant Core 2026.2.3 or later, Recorder, and a Thames Water online account showing recent hourly usage. Check that you can view your readings on the supplier's website before starting.
 
-1. In HACS, open the menu and select **Custom repositories**. Add `https://github.com/wakefib/ha-thames-water-uk` as **Integration**. Skip this step if Thames Water UK already appears in the catalogue.
+[![Open Thames Water UK in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=wakefib&repository=ha-thames-water-uk&category=integration)
+
+1. Open the Marketplace link above to add the repository. If you use HACS, open the menu and select **Custom repositories**. Add `https://github.com/wakefib/ha-thames-water-uk` as **Integration**. Skip this step if Thames Water UK already appears in the catalogue.
 2. Download **Thames Water UK** and restart Home Assistant.
 3. Go to **Settings → Devices & services → Add integration** and search for **Thames Water UK**.
 4. Enter your account email, password, account number and meter ID. Use the meter identifier shown for that account and keep any leading zeroes. Setup checks for at least one measured hour in the last seven days.
