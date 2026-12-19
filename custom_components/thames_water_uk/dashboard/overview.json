@@ -1,0 +1,14 @@
+{
+  "views": [
+    {
+      "title": "Overview",
+      "path": "overview",
+      "type": "panel",
+      "cards": [
+        {
+          "type": "custom:tw-uk-water-usage"
+        }
+      ]
+    }
+  ]
+}

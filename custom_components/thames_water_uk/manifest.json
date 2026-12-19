@@ -1,0 +1,17 @@
+{
+  "domain": "thames_water_uk",
+  "name": "Thames Water UK",
+  "codeowners": [
+    "@wakefib"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/wakefib/ha-thames-water-uk",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/wakefib/ha-thames-water-uk/issues",
+  "requirements": [],
+  "version": "0.1.5"
+}

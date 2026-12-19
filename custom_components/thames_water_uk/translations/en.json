@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Thames Water UK",
+        "description": "Use your Thames Water online account and smart meter details. Setup checks for recent hourly readings.",
+        "data": {
+          "username": "Email address",
+          "password": "Password",
+          "price": "Usage rate (£ per litre, 0 disables costs)",
+          "interval": "Hours between checks (2–24)",
+          "history": "Days to backfill (7–365)",
+          "account_number": "Account number",
+          "meter_id": "Meter ID"
+        }
+      },
+      "reconfigure": {
+        "title": "Update Thames Water UK",
+        "description": "Leave the password blank to keep it. Usage costs exclude standing charges.",
+        "data": {
+          "username": "Email address",
+          "password": "Password",
+          "price": "Usage rate (£ per litre, 0 disables costs)",
+          "interval": "Hours between checks (2–24)",
+          "history": "Days to backfill (7–365)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "Enter your current Thames Water credentials.",
+        "data": {
+          "username": "Email address",
+          "password": "Password",
+          "price": "Usage rate (£ per litre, 0 disables costs)",
+          "interval": "Hours between checks (2–24)",
+          "history": "Days to backfill (7–365)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Thames Water rejected the email or password.",
+      "required": "Enter the account details and password.",
+      "invalid_price": "Enter a valid price per litre.",
+      "meter_format": "The hourly reading format has changed.",
+      "no_readings": "No measured hours were returned for the last seven days. Check your meter ID and online readings.",
+      "forbidden": "Thames Water refused access to the account portal (HTTP 403).",
+      "cannot_connect": "Unable to complete the portal connection.",
+      "meter_error": "Check the account number and meter ID.",
+      "rate_limited": "Thames Water has limited requests. Try again later.",
+      "account_form_changed": "The portal did not return the expected sign-in form.",
+      "sign_in_refused": "Sign-in was refused. Check for an extra verification step on the website.",
+      "session_expired": "The portal did not return meter data. Sign in again."
+    },
+    "abort": {
+      "single_instance_allowed": "Only one Thames Water UK meter is supported.",
+      "already_configured": "This meter is already configured.",
+      "reauth_successful": "Sign-in updated.",
+      "reconfigure_successful": "Settings updated."
+    }
+  }
+}

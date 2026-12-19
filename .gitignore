@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.agent/
+.storage/
+.env*
+secrets.yaml
+dist/
+*.log
+*.db*
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,19 @@
+name: Tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: python -m pip install requests tzdata
+      - run: python -m unittest discover -s tests/thames_water_uk
+      - run: python scripts/package.py
+      - run: node --check custom_components/thames_water_uk/dashboard/water-usage.js
