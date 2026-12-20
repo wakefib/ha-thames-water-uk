@@ -9,6 +9,7 @@ version = json.loads((component / "manifest.json").read_text(encoding="utf-8"))[
 archive = ROOT / "dist" / f"thames-water-uk-{version}.zip"
 archive.parent.mkdir(exist_ok=True)
 with ZipFile(archive, "w", ZIP_DEFLATED) as output:
+    output.write(ROOT / "LICENSE", "custom_components/thames_water_uk/LICENSE")
     for glob in ("*.py", "*.json", "translations/*.json", "brand/*.png", "dashboard/*.js", "dashboard/*.json"):
         for path in sorted(component.glob(glob)):
             output.write(path, path.relative_to(ROOT))
